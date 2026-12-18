@@ -19,6 +19,8 @@ import {
 } from "@/data/products";
 import { ProductCard } from "@/components/ProductCard";
 import { VRProductInspector } from "@/components/VRProductInspector";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema } from "@/lib/seo";
 import { FadeIn, STUDIO_EASE } from "@/components/MotionPrimitives";
 
 type SortMode = "featured" | "price-asc" | "price-desc" | "rating";
@@ -58,6 +60,20 @@ export default function ProductsPage() {
 
   return (
     <div className="bg-[#0F0F23]">
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our Products", path: "/products" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Interactive Warriors Digital Store — UI/UX Design Kits & Digital Artwork",
+            url: `${SITE_URL}/products`,
+          },
+        ]}
+      />
       {/* VR-Style Products Hero */}
       <section className="bg-metaverse-glow relative border-b border-[#4C1D95]/50 py-16 lg:py-24">
         <div className="bg-metaverse-grid pointer-events-none absolute inset-0 opacity-45" />

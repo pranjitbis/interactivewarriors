@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { ServiceItem, SERVICES } from "@/data/services";
 import { PORTFOLIO_PROJECTS } from "@/data/portfolio";
+import { SERVICE_PRICING_MAP, LAST_UPDATED_LABEL } from "@/lib/seo";
 import { DynamicIcon } from "./IconMap";
 import {
   FadeIn,
@@ -26,6 +27,7 @@ import {
 
 export function ServiceDetailClient({ service }: { service: ServiceItem }) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const pricing = SERVICE_PRICING_MAP[service.slug];
 
   const relatedProjects = PORTFOLIO_PROJECTS.filter(
     (p) => p.relatedServiceSlug === service.slug
@@ -92,6 +94,36 @@ export function ServiceDetailClient({ service }: { service: ServiceItem }) {
               >
                 {service.heroDescription}
               </motion.p>
+
+              {/* Visible Pricing & Timeline Transparency (GEO Citation Signal) */}
+              {pricing && (
+                <div className="glass-hud mt-6 grid grid-cols-1 gap-3 rounded-xl p-4 sm:grid-cols-3">
+                  <div>
+                    <div className="text-[10px] font-bold tracking-wider text-[#A78BFA] uppercase">
+                      Typical Investment
+                    </div>
+                    <div className="mt-0.5 font-display text-sm text-white">
+                      {pricing.range}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] font-bold tracking-wider text-[#A78BFA] uppercase">
+                      Delivery Timeline
+                    </div>
+                    <div className="mt-0.5 text-xs font-semibold text-[#22D3EE]">
+                      {pricing.timeline}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] font-bold tracking-wider text-[#A78BFA] uppercase">
+                      Spec Updated
+                    </div>
+                    <div className="mt-0.5 text-xs font-semibold text-[#CBD5E1]">
+                      {LAST_UPDATED_LABEL}
+                    </div>
+                  </div>
+                </div>
+              )}
 
               <motion.div
                 initial={{ opacity: 0, y: 20 }}

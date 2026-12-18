@@ -205,7 +205,19 @@ export function Footer() {
             Rights Reserved.
           </p>
           <div className="flex items-center gap-5">
-            <span className="text-[#22D3EE]">
+            <a
+              href="/llms.txt"
+              className="text-[#A78BFA] transition-colors hover:text-[#22D3EE]"
+            >
+              llms.txt
+            </a>
+            <a
+              href="/sitemap.xml"
+              className="text-[#A78BFA] transition-colors hover:text-[#22D3EE]"
+            >
+              sitemap.xml
+            </a>
+            <span className="hidden text-[#22D3EE] md:inline">
               Desktop Full Immersion &bull; Mobile 3D &bull; VR Ready
             </span>
             <button

@@ -8,6 +8,8 @@ import { SERVICES } from "@/data/services";
 import { WORK_PROCESS } from "@/data/studio";
 import { DynamicIcon } from "@/components/IconMap";
 import { AIServiceRecommender } from "@/components/AIServiceRecommender";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema } from "@/lib/seo";
 import {
   FadeIn,
   Tilt3DCard,
@@ -33,6 +35,20 @@ export default function ServicesPage() {
 
   return (
     <div className="bg-[#0F0F23]">
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our Services", path: "/services" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Interactive Warriors Studio Services",
+            url: `${SITE_URL}/services`,
+          },
+        ]}
+      />
       {/* Services Hero + Interactive AI Recommender */}
       <section className="bg-metaverse-glow relative border-b border-[#4C1D95]/50 py-16 lg:py-24">
         <div className="bg-metaverse-grid pointer-events-none absolute inset-0 opacity-45" />
@@ -162,6 +178,89 @@ export default function ServicesPage() {
               ))}
             </motion.div>
           </AnimatePresence>
+        </div>
+      </section>
+
+      {/* Stack & Pricing Comparison Table (GEO Citation Asset) */}
+      <section className="border-b border-[#4C1D95]/45 bg-[#0B0B1D] py-20">
+        <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-10 xl:px-14">
+          <SectionHeader
+            eyebrow="Architecture & Pricing Guide"
+            title="Unity vs Unreal vs"
+            highlight="Next.js & Flutter"
+            description="Transparent investment benchmarks and technical trade-offs to help founders pick the right stack before writing a single line of code."
+          />
+          <div className="glass-hud mt-8 overflow-hidden rounded-2xl">
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[760px] text-left text-sm">
+                <thead className="border-b border-[#7C3AED]/40 bg-[#090917]/80 text-xs tracking-wider text-[#22D3EE] uppercase">
+                  <tr>
+                    <th className="px-6 py-4">Technology Track</th>
+                    <th className="px-6 py-4">Best For</th>
+                    <th className="px-6 py-4">Typical Investment</th>
+                    <th className="px-6 py-4">Prototype / Launch</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#4C1D95]/30">
+                  <tr className="hover:bg-[#7C3AED]/10">
+                    <td className="px-6 py-4 font-display text-sm text-white uppercase">
+                      Unity 3D / XR
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">
+                      Mobile games, WebGL, Meta Quest standalone VR training &amp; AR apps
+                    </td>
+                    <td className="px-6 py-4 font-semibold text-[#22D3EE]">
+                      ₹2,00,000 – ₹12,00,000+
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">2–4 wks / 6–14 wks</td>
+                  </tr>
+                  <tr className="hover:bg-[#7C3AED]/10">
+                    <td className="px-6 py-4 font-display text-sm text-white uppercase">
+                      Unreal Engine 5
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">
+                      Photorealistic real-estate VR walkthroughs, PC/console games &amp; 4K cinematics
+                    </td>
+                    <td className="px-6 py-4 font-semibold text-[#22D3EE]">
+                      ₹2,50,000 – ₹15,00,000+
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">3–5 wks / 8–16 wks</td>
+                  </tr>
+                  <tr className="hover:bg-[#7C3AED]/10">
+                    <td className="px-6 py-4 font-display text-sm text-white uppercase">
+                      Next.js + React + AI
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">
+                      SEO/GEO flagship websites, SaaS dashboards, digital stores &amp; AI agent portals
+                    </td>
+                    <td className="px-6 py-4 font-semibold text-[#22D3EE]">
+                      ₹75,000 – ₹6,00,000+
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">1–2 wks / 3–8 wks</td>
+                  </tr>
+                  <tr className="hover:bg-[#7C3AED]/10">
+                    <td className="px-6 py-4 font-display text-sm text-white uppercase">
+                      Flutter / React Native
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">
+                      Cross-platform iOS &amp; Android consumer commerce, booking &amp; social apps
+                    </td>
+                    <td className="px-6 py-4 font-semibold text-[#22D3EE]">
+                      ₹1,50,000 – ₹8,00,000+
+                    </td>
+                    <td className="px-6 py-4 text-[#CBD5E1]">2–3 wks / 6–12 wks</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="border-t border-[#7C3AED]/35 bg-[#090917]/85 px-6 py-4 text-xs leading-relaxed text-[#CBD5E1]">
+              <strong className="text-[#F43F5E] uppercase">Bottom line:</strong>{" "}
+              Pick <strong>Unity</strong> for agile mobile games and standalone Quest VR,{" "}
+              <strong>Unreal Engine 5</strong> for photorealistic architectural walkthroughs,{" "}
+              <strong>Next.js</strong> for SEO/GEO web &amp; SaaS platforms, and{" "}
+              <strong>Flutter</strong> for single-codebase iOS and Android apps.
+            </div>
+          </div>
         </div>
       </section>
 

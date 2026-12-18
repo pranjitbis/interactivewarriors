@@ -1,0 +1,61 @@
+# Interactive Warriors Studio Private Limited
+
+> Creative technology studio in Gandhinagar, Gujarat, India building Unity & Unreal Engine games, photorealistic AR/VR walkthroughs, Next.js web platforms, Flutter/React Native mobile apps, AI agents, and selling commercial UI/UX design kits and 8K digital artwork.
+
+Interactive Warriors Studio Private Limited ("We Make It Real") serves startups, real estate developers, game publishers, and global enterprises from its studio headquarters in Kudasan, Gandhinagar, Gujarat, India. Unlike traditional agencies that separate engineering from art, Interactive Warriors unites game programmers, spatial XR technologists, full-stack web/mobile engineers, UI/UX architects, and 2D/3D artists in one studio—alongside a direct digital storefront selling Figma design systems, Unity/Unreal game HUD kits, and collector-grade 8K digital art.
+
+Last updated: December 18, 2026
+
+## Key Pages
+
+- [Home / Virtual Lobby](https://interactivewarriors.tech/): Studio overview, 4 interactive portals (Products, Services, Portfolio, Gaming Zone), client testimonials, studio benchmarks, and FAQs.
+- [Our Services](https://interactivewarriors.tech/services): AI Service Recommendation Engine, transparent studio pricing ranges, stack comparison table, and directory of 9 dedicated service pages.
+- [Our Products](https://interactivewarriors.tech/products): Digital storefront with interactive 3D Rotate & Inspect previews selling UI/UX Design Kits (₹1,799–₹6,499), Game HUD Kits (₹1,999–₹5,499), and 8K Digital Artwork (₹1,299–₹4,799).
+- [Our Portfolio](https://interactivewarriors.tech/portfolio): Verified case studies across Web Platforms, Mobile Apps, Unity/Unreal Games, and Real-Time VR Walkthroughs.
+- [About Us](https://interactivewarriors.tech/about): Studio story, leadership craft pods, delivery metrics (100% Game Dev, 95% AR/VR, 100% Web/App, 90% Art & Design), and Gandhinagar headquarters.
+- [Contact Us](https://interactivewarriors.tech/contact): Direct project inquiry deck with service selector, budget ranges (Under ₹1L to ₹8L+), and office contact details.
+
+## Dedicated Service Pages (9 Core Disciplines)
+
+- [Game Development](https://interactivewarriors.tech/services/game-development): 2D/3D, mobile, PC, WebGL, and multiplayer game development in Unity 3D and Unreal Engine 5. Typical prototype: 2–4 weeks; full titles: ₹2.5L–₹15L+.
+- [AR / VR & Metaverse Development](https://interactivewarriors.tech/services/ar-vr-development): 90Hz architectural VR walkthroughs, industrial safety training simulations, Meta Quest 3 / OpenXR builds, and WebAR product try-on. Typical project: ₹2L–₹12L+.
+- [Web Development](https://interactivewarriors.tech/services/web-development): High-speed Next.js, React, TypeScript websites, SaaS dashboards, Three.js 3D sites, and Razorpay/Stripe e-commerce storefronts. Typical project: ₹75,000–₹6L+.
+- [Mobile App Development](https://interactivewarriors.tech/services/mobile-app-development): Cross-platform Flutter & React Native and native iOS/Android consumer and enterprise applications. Typical project: ₹1.5L–₹8L+.
+- [UI / UX & 2D / 3D Art Design](https://interactivewarriors.tech/services/ui-ux-design): Tokenized Figma design systems, game HUDs, 2D concept illustration, and Blender/ZBrush 3D characters. Typical project: ₹60,000–₹4L+.
+- [AI & ML Development](https://interactivewarriors.tech/services/ai-ml-development): Custom LLM agents, RAG knowledge assistants, computer vision (OpenCV/PyTorch), and workflow automation. Typical project: ₹1.5L–₹10L+.
+- [Video & 3D Animation](https://interactivewarriors.tech/services/video-animation): 4K 60fps game & app trailers, 3D product visualization, character animation, and explainer videos. Typical project: ₹45,000–₹3L+.
+- [Cyber Security](https://interactivewarriors.tech/services/cyber-security): OWASP web/mobile security audits, infrastructure hardening, and secure architecture reviews.
+- [IT Consulting & Digital Strategy](https://interactivewarriors.tech/services/it-consulting): Technical architecture blueprints, MVP scoping, legacy modernization, and dedicated studio pods.
+
+## Featured Digital Products (Instant Commercial & Personal Licensing)
+
+- [Onyx Pro — Dark SaaS & Studio UI/UX Design System](https://interactivewarriors.tech/products/onyx-cyber-design-system-pro): 480+ Figma components & Tailwind v4 tokens. Personal ₹2,499 / Commercial ₹6,499.
+- [Crimson Ronin — Collector Cyberpunk Digital Artwork](https://interactivewarriors.tech/products/crimson-ronin-cyberpunk-art-edition): 8K PNG, CMYK 300 DPI TIFF, Layered PSD. Personal ₹1,299 / Commercial ₹4,499.
+- [Vanguard Tactical — Sci-Fi Game UI & HUD Kit](https://interactivewarriors.tech/products/vanguard-tactical-game-hud-kit): 180+ Unity/Unreal ready modular HUD assets. Personal ₹1,999 / Commercial ₹5,499.
+- [Molten Obsidian — 3D Abstract Digital Art Series](https://interactivewarriors.tech/products/molten-obsidian-3d-sculpture-series): 6× 8K renders + Blender scenes. Personal ₹1,499 / Commercial ₹3,999.
+- [Velox — Dark Mobile Commerce & Fintech App UI Kit](https://interactivewarriors.tech/products/velox-mobile-commerce-ui-kit): 110+ iOS & Android Figma screens. Personal ₹1,799 / Commercial ₹4,999.
+- [Cyber Sentinel — Sci-Fi Warrior Concept & Character Pack](https://interactivewarriors.tech/products/cyber-sentinel-concept-art-pack): 6K key art & armor turnarounds. Personal ₹1,599 / Commercial ₹4,799.
+- [Aether XR — Spatial Computing & VR Dashboard UI Kit](https://interactivewarriors.tech/products/spatial-vr-interface-kit): 60+ VisionOS & Meta Quest spatial UI panels. Personal ₹2,199 / Commercial ₹5,999.
+- [Neon Apex — Futuristic Cityscape & Mech Art Collection](https://interactivewarriors.tech/products/neon-apex-3d-environment-artwork): 4× 8K Unreal Engine keyframes & cinema LUTs. Personal ₹1,399 / Commercial ₹4,199.
+
+## Highlighted Portfolio Case Studies
+
+- [Luxora Residences — Photorealistic VR Walkthrough](https://interactivewarriors.tech/portfolio/luxora-architectural-vr-walkthrough): 90Hz Unreal Engine 5 architectural VR tour that drove 3.4x faster pre-launch bookings.
+- [Neon Vanguard — Sci-Fi Cyber Action Game](https://interactivewarriors.tech/portfolio/neon-vanguard-cyber-runner): 60 FPS cross-platform Unity action game with 42% Day-7 retention under 138 MB.
+- [QuantumPulse — AI Telemetry & FinTech Web Platform](https://interactivewarriors.tech/portfolio/quantumpulse-saas-analytics-web): Next.js SaaS portal scoring 99/100 Lighthouse and lifting enterprise demo leads by 64%.
+- [Velox Prime — Luxury Gear & Fitness Mobile App](https://interactivewarriors.tech/portfolio/velox-prime-mobile-commerce-app): Flutter iOS/Android commerce app increasing mobile checkout completion by +52%.
+- [AetherSim — Industrial Safety VR Training](https://interactivewarriors.tech/portfolio/aether-industrial-vr-training): Unity XR factory safety simulation cutting onboarding training costs by 70%.
+
+## Contact & Location
+
+- Legal Name: Interactive Warriors Studio Private Limited
+- Email: interactivewarriors@gmail.com
+- Phone: +91 7874348171
+- Address: A507, 5th Floor, The Landmark, Kudasan, Gandhinagar, Gujarat 382419, India
+- Hours: Monday – Saturday, 10:00 AM – 7:00 PM IST
+- Service Area: Gandhinagar, Ahmedabad, Gujarat, Pan-India, and Global Remote Clients
+- LinkedIn: https://www.linkedin.com/company/interactive-warriors/
+- Behance: https://www.behance.net/interactivewarriors
+- YouTube: https://www.youtube.com/watch?v=2In6TQssEwI
+- Instagram: https://www.instagram.com/interactivewarriors/
+- Facebook: https://www.facebook.com/InteractiveWarriors

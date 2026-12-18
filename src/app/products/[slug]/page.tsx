@@ -1,8 +1,14 @@
 import React from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { PRODUCTS, getProductBySlug } from "@/data/products";
+import { PRODUCTS, getProductBySlug, formatINR } from "@/data/products";
 import { ProductDetailClient } from "@/components/ProductDetailClient";
+import { JsonLd } from "@/components/JsonLd";
+import {
+  buildPageMetadata,
+  buildProductSchema,
+  buildBreadcrumbSchema,
+} from "@/lib/seo";
 
 export function generateStaticParams() {
   return PRODUCTS.map((product) => ({ slug: product.slug }));
@@ -16,10 +22,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return { title: "Product Not Found" };
-  return {
+  return buildPageMetadata({
     title: product.title,
-    description: product.subtitle,
-  };
+    description: `${product.subtitle}. Personal license ${formatINR(product.pricePersonal)}, Commercial Studio license ${formatINR(product.priceCommercial)}. Rated ${product.rating.toFixed(1)}/5 by ${product.reviewCount} creators.`,
+    path: `/products/${product.slug}`,
+    image: product.image,
+    keywords: [product.category, ...product.formats],
+  });
 }
 
 export default async function ProductDetailPage({
@@ -34,5 +43,19 @@ export default async function ProductDetailPage({
     notFound();
   }
 
-  return <ProductDetailClient product={product} />;
+  return (
+    <>
+      <JsonLd
+        data={[
+          buildProductSchema(product),
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our Products", path: "/products" },
+            { name: product.title, path: `/products/${product.slug}` },
+          ]),
+        ]}
+      />
+      <ProductDetailClient product={product} />
+    </>
+  );
 }

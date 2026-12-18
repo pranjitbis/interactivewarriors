@@ -9,6 +9,8 @@ import {
   PORTFOLIO_PROJECTS,
   PortfolioCategory,
 } from "@/data/portfolio";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema } from "@/lib/seo";
 import { FadeIn, Tilt3DCard, STUDIO_EASE } from "@/components/MotionPrimitives";
 
 export default function PortfolioPage() {
@@ -26,6 +28,20 @@ export default function PortfolioPage() {
 
   return (
     <div className="bg-[#0F0F23]">
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our Portfolio", path: "/portfolio" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Interactive Warriors Portfolio — Web, App, Game & VR Projects",
+            url: `${SITE_URL}/portfolio`,
+          },
+        ]}
+      />
       {/* Portfolio Hero */}
       <section className="bg-metaverse-glow relative border-b border-[#4C1D95]/50 py-16 lg:py-24">
         <div className="bg-metaverse-grid pointer-events-none absolute inset-0 opacity-45" />

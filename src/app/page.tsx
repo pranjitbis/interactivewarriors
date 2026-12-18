@@ -36,6 +36,7 @@ import { PRODUCTS } from "@/data/products";
 import { DynamicIcon } from "@/components/IconMap";
 import { ProductCard } from "@/components/ProductCard";
 import { GamingZoneSection } from "@/components/GamingZoneSection";
+import { GeoKnowledgeSection } from "@/components/GeoKnowledgeSection";
 import {
   FadeIn,
   StaggerContainer,
@@ -751,6 +752,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ================= GEO KNOWLEDGE, COMPARISON TABLE & FAQS ================= */}
+      <GeoKnowledgeSection />
 
       {/* ================= FINAL CTA ================= */}
       <section className="relative overflow-hidden bg-[#0F0F23] py-20 lg:py-24">
