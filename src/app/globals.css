@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+/* === UI/UX PRO MAX MASTER DESIGN TOKENS (Interactive Warriors — Metaverse / VR / Gaming) === */
+:root {
+  --color-primary: #7C3AED;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #A78BFA;
+  --color-on-secondary: #0F172A;
+  --color-accent: #F43F5E;
+  --color-on-accent: #FFFFFF;
+  --color-cyan: #22D3EE;
+  --color-background: #0F0F23;
+  --color-background-deep: #090917;
+  --color-foreground: #E2E8F0;
+  --color-card: #1E1C35;
+  --color-card-foreground: #E2E8F0;
+  --color-muted: #27273B;
+  --color-muted-foreground: #94A3B8;
+  --color-border: #4C1D95;
+  --color-border-subtle: rgba(167, 139, 250, 0.2);
+  --color-destructive: #EF4444;
+  --color-ring: #7C3AED;
+
+  --glass-bg: rgba(30, 28, 53, 0.62);
+  --glass-bg-strong: rgba(20, 18, 40, 0.84);
+  --glass-border: rgba(167, 139, 250, 0.24);
+  --blur-amount: 16px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+}
+
+@theme inline {
+  --color-iw-black: var(--color-background);
+  --color-iw-deep: var(--color-background-deep);
+  --color-iw-surface: #16152E;
+  --color-iw-card: var(--color-card);
+  --color-iw-accent: #1B1933;
+  --color-iw-elevated: #272546;
+  --color-iw-border: rgba(167, 139, 250, 0.22);
+  --color-iw-border-strong: var(--color-border);
+  --color-iw-primary: var(--color-primary);
+  --color-iw-secondary: var(--color-secondary);
+  --color-iw-red: var(--color-accent);
+  --color-iw-red-hover: #E11D48;
+  --color-iw-cyan: var(--color-cyan);
+  --color-iw-muted: var(--color-muted-foreground);
+  --color-iw-muted-light: #CBD5E1;
+
+  --font-display: var(--font-russo), "Russo One", sans-serif;
+  --font-sans: var(--font-chakra), "Chakra Petch", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0F0F23;
+  color: #E2E8F0;
+}
+
+body {
+  background-color: #0F0F23;
+  color: #E2E8F0;
+  font-family: var(--font-chakra), "Chakra Petch", system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-russo), "Russo One", sans-serif;
+  letter-spacing: 0.03em;
+}
+
+/* Zero native scrollbar for horizontal chips & tabs */
+.no-scrollbar {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Futuristic Metaverse Glassmorphism Surface */
+.glass-hud {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--blur-amount));
+  -webkit-backdrop-filter: blur(var(--blur-amount));
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 12px 36px rgba(5, 4, 18, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-hud-strong {
+  background: var(--glass-bg-strong);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  box-shadow:
+    0 20px 50px rgba(4, 3, 15, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* VR Perspective Grid */
+.bg-metaverse-grid {
+  background-image:
+    linear-gradient(to right, rgba(124, 58, 237, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(124, 58, 237, 0.12) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Legacy utility alias mapped to metaverse grid */
+.bg-tactical-grid {
+  background-image:
+    linear-gradient(to right, rgba(167, 139, 250, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(167, 139, 250, 0.09) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+/* Metaverse Cosmic Neon Ambient Glow */
+.bg-metaverse-glow,
+.bg-crimson-glow {
+  background:
+    radial-gradient(ellipse 65% 45% at 20% 0%, rgba(124, 58, 237, 0.28) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 40% at 85% 5%, rgba(244, 63, 94, 0.22) 0%, transparent 62%),
+    radial-gradient(ellipse 40% 35% at 50% 100%, rgba(34, 211, 238, 0.08) 0%, transparent 70%);
+}
+
+/* Neon Border Glow Hover */
+.neon-ring-hover {
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+.neon-ring-hover:hover {
+  border-color: rgba(244, 63, 94, 0.65);
+  box-shadow:
+    0 0 28px rgba(124, 58, 237, 0.28),
+    0 14px 40px rgba(5, 4, 18, 0.65);
+}
+
+/* Subtle HUD Scanline Accent */
+.hud-corner-brackets {
+  position: relative;
+}
+.hud-corner-brackets::before,
+.hud-corner-brackets::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  border-color: #22D3EE;
+  opacity: 0.7;
+}
+.hud-corner-brackets::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid #22D3EE;
+  border-left: 2px solid #22D3EE;
+  border-top-left-radius: 6px;
+}
+.hud-corner-brackets::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 2px solid #F43F5E;
+  border-bottom: 2px solid #F43F5E;
+  border-bottom-right-radius: 6px;
+}
+
+/* Accessible visible focus rings */
+:focus-visible {
+  outline: 2px solid #22D3EE;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: #7C3AED;
+  color: #FFFFFF;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
